@@ -37,7 +37,6 @@ https://babeljs.io/docs/plugins/ 可以考虑撸下文档
 
 
 ## 参考文献
-- [webpack使用优化](http://www.alloyteam.com/2016/01/webpack-use-optimization/)
 - [使用 webpack + react + redux + es6 开发组件化前端项目](http://blog.csdn.net/fengyinchao/article/details/51965886)
 - [webpack多页应用架构系列](https://segmentfault.com/a/1190000006843916)
 - [webpack 从 v1 迁移到 v2](https://doc.webpack-china.org/guides/migrating/)
